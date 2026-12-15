@@ -49,7 +49,7 @@ section{background:var(--surface);border-radius:28px;padding:26px 28px;box-shado
 h2{font-family:var(--font-head);font-size:25px;margin:0 0 16px;display:inline-block;padding:2px 16px;border-radius:999px;font-weight:600}
 section:nth-of-type(1) h2{background:var(--t-pink)} section:nth-of-type(2) h2{background:var(--t-sky)}
 section:nth-of-type(3) h2{background:var(--t-yellow)} section:nth-of-type(4) h2{background:var(--t-mint)}
-section:nth-of-type(5) h2{background:var(--t-lav)} section:nth-of-type(6) h2{background:var(--t-peach)}
+section:nth-of-type(5) h2{background:var(--t-lav)} section:nth-of-type(6) h2{background:var(--t-peach)} section:nth-of-type(7) h2{background:var(--t-pink)}
 p{margin:0 0 12px;max-width:68ch}
 .tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
 .tl li{border-radius:20px;padding:14px 18px}
@@ -69,7 +69,7 @@ p{margin:0 0 12px;max-width:68ch}
 ul.plain{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;max-width:68ch}
 ul.plain li{display:flex;gap:12px;align-items:flex-start}
 ul.plain li::before{content:"";flex:none;width:14px;height:14px;margin-top:7px;border-radius:50%}
-ul.plain li:nth-child(1)::before{background:var(--pink)} ul.plain li:nth-child(2)::before{background:var(--mint)} ul.plain li:nth-child(3)::before{background:var(--sky)}
+ul.plain li:nth-child(3n+1)::before{background:var(--pink)} ul.plain li:nth-child(3n+2)::before{background:var(--mint)} ul.plain li:nth-child(3n)::before{background:var(--sky)}
 .hello{font-size:22px;font-weight:600;margin:0 0 2px;display:flex;align-items:center;gap:8px}
 .wave{flex:none;font-size:24px;line-height:1}
 </style>
@@ -92,26 +92,36 @@ ul.plain li:nth-child(1)::before{background:var(--pink)} ul.plain li:nth-child(2
   <section>
     <h2>Education</h2>
     <ol class="tl">
-      <li><span class="when">2024 – Current</span><h3>MS Computer Science</h3><p><strong>Thesis topic:</strong> Use of AI in Education</p><p>Build an AI approach that reads a student’s answer and explanation and finds the wrong rule, assumption or idea behind it.</p></li>
-      <li><span class="when">2014 – 2018</span><h3>BS Software Engineering, COMSATS University Islamabad, Pakistan</h3><p>CGPA: 3.2/4</p></li>
-      <li><span class="when">2012 – 2014</span><h3>High School, Fazaia Degree College, Pakistan</h3></li>
+      <li><span class="when">2024 – Current</span><h3>MS in Computer Science, Air University, Pakistan</h3><p><strong>Thesis topic:</strong> AI in education – detecting student misconceptions from written explanations</p><p>Build an AI approach that reads a student’s answer and explanation and finds the wrong rule, assumption or idea behind it.</p><p>Current CGPA: 3.3/4.00</p></li>
+      <li><span class="when">2014 – 2018</span><h3>BS in Software Engineering, COMSATS University Islamabad, Pakistan</h3><p>CGPA: 3.23/4.00</p></li>
+      <li><span class="when">2012 – 2014</span><h3>High School (FSc &amp; Matriculation), Fazaia Degree College, Kamra, Pakistan</h3></li>
     </ol>
   </section>
 
   <section>
     <h2>What I want to study</h2>
     <ul class="plain">
-      <li>How technology can improve learning in school classrooms.</li>
-      <li>How teachers adopt new digital tools, and what training makes it last.</li>
-      <li>How educational programmes are evaluated, so that schools can tell what works.</li>
+      <li>Use of AI and digital tools in education.</li>
+      <li>Educational technology and instructional design.</li>
+      <li>How digital tools affect learning, including teacher adoption and educational programme evaluation.</li>
+      <li>AI-supported formative assessment and feedback.</li>
     </ul>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Programming</h3><p>Python, Java, C++</p></div>
+      <div class="card"><h3>Web &amp; databases</h3><p>PHP, HTML, CSS, JavaScript, MySQL</p></div>
+      <div class="card"><h3>Tools</h3><p>Microsoft Office, Microsoft Forms, Kahoot, Quizizz, Zoom, Microsoft Teams</p></div>
+    </div>
   </section>
 
   <section>
     <h2>My Undergrad Projects</h2>
     <div class="grid">
-      <div class="card"><span class="when">2018</span><h3>Doctor Recommender System</h3><p>An Android app along with a web-based admin panel to manage database. It was created using Java, CSS, PHP, and MySQL.</p></div>
-      <div class="card"><span class="when">2017</span><h3>Student Record Keeping System</h3><p>A web based system for keeping student records created using PHP, HTML, JavaScript, and MySQL.</p></div>
+      <div class="card"><span class="when">2018</span><h3>Doctor Recommender System</h3><p>Android app with a web admin panel. Built with Java, CSS, PHP and MySQL; the admin panel manages the database.</p></div>
+      <div class="card"><span class="when">2017</span><h3>Student Record Keeping System</h3><p>Web-based system. Built with PHP, HTML, JavaScript and MySQL to keep and manage student records.</p></div>
     </div>
   </section>
 
@@ -121,12 +131,13 @@ ul.plain li:nth-child(1)::before{background:var(--pink)} ul.plain li:nth-child(2
       <li>
         <span class="when">Nov 2018 – Mar 2022 || Rejoined Sept 2023 – Present</span>
         <h3>Roots Millennium School, Indus Campus, Pakistan</h3>
-        <p>Teaching Cambridge Computer Science and ICT to secondary and upper secondary learners.</p>
+        <p>Teach Cambridge Computer Science and ICT to secondary and upper secondary learners.</p>
+        <p>Design lesson plans, practical lab sessions and digital quizzes and assessments.</p>
       </li>
       <li>
         <span class="when">Aug 2022 – Aug 2023</span>
         <h3>Fazaia Inter College Minhas, Kamra, Pakistan</h3>
-        <p>Taught Maths and Computer to primary year learners.</p>
+        <p>Taught Maths and Computer to primary year learners and kept academic records and progress reports.</p>
       </li>
     </ol>
   </section>
@@ -141,13 +152,14 @@ ul.plain li:nth-child(1)::before{background:var(--pink)} ul.plain li:nth-child(2
       <li>Millennium Online Planning, Tools &amp; Resource Management programme, for planning and managing teaching resources online.</li>
       <li>Computer lab in-charge. Responsible for the school's computer lab and its use in lessons.</li>
       <li>MIE expert trainer. Trains colleagues to use Microsoft tools in teaching.</li>
+      <li>Letters of appreciation for outstanding CAIE results and dedication.</li>
     </ul>
   </section>
 
   <section>
     <h2>Why Am I a Good Fit for This Degree?</h2>
     <p>I bring eight years of classroom teaching experience to my graduate studies in Education. Over the years, I have seen which instructional designs hold students' attention, where technology helps learning and where it only adds noise, and how a well-planned lesson can fail when it meets a real classroom.</p>
-    <p>Together with my Software Engineering degree, my experience gives me both the technical skills to build and evaluate digital learning tools and the practical judgement to know whether they work for teachers and students.</p>
+    <p>Together with my Software Engineering degree and my current MS in Computer Science, my experience gives me both the technical skills to build and evaluate digital learning tools and the practical judgement to know whether they work for teachers and students.</p>
     <p>I do not come to graduate study only to learn what teaching is. I come with real problems from my own classroom, ready to study them with proper research methods, and I will bring that experience into discussions, projects and the evaluation of educational programmes. I want to learn how to address these questions properly, so that what I find can help other teachers too.</p>
   </section>
 </div>
